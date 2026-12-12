@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/hero.png" alt="Outlander Gear Product Copilot on Azure AI Foundry" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="Brandy, Zero-Hallucination Product Copilot on Azure AI Foundry" width="100%"></p>
 
-# Outlander Gear Product Copilot · Azure AI Foundry RAG
+# Brandy: Zero-Hallucination Product Copilot (Azure AI Foundry)
 
-A retrieval-augmented generation (RAG) copilot that answers customer questions about the Outlander Gear product catalogue and cites the source document for every answer. Built on Azure AI Foundry with the Microsoft Foundry Agent workflow, Azure AI Search and gpt-5-mini.
+Brandy is a retrieval-augmented generation (RAG) copilot that answers customer questions only from the Outlander Gear product catalogue and cites the source document for every answer. It scored 100% groundedness in automated evaluation: nothing in its answers was invented. In Azure the agent resource is named Outlander-Product-Copilot. Built on Azure AI Foundry with the Microsoft Foundry Agent workflow, Azure AI Search and gpt-5-mini.
 
 Siddharth Pachpor · December 2026
 

@@ -1,4 +1,4 @@
-# Outlander Gear Product Copilot · Evidence package
+# Brandy: Zero-Hallucination Product Copilot · Evidence package
 
 Siddharth Pachpor · 12 December 2026
 
