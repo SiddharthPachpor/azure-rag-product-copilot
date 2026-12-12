@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="Brandy, Zero-Hallucination Product Copilot on Azure AI Foundry" width="100%"></p>
+<p align="center"><img src="assets/brandy_hero.png" alt="Brandy, Zero-Hallucination Product Copilot on Azure AI Foundry" width="100%"></p>
 
 # Brandy: Zero-Hallucination Product Copilot (Azure AI Foundry)
 
@@ -74,7 +74,7 @@ Manual evaluation on the traces of v5: one Bad (narration only, no price) and on
 ## Repository layout
 
 ```
-assets/                       hero image
+assets/                       Brandy hero image
 screenshots/                  52 build screenshots in chronological order, descriptive names
 submission/                   evidence package (also zipped as Outlander_Copilot_Submission.zip)
   01_Evaluation_Report.pdf    evaluation report (docx included)
